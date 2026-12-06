@@ -1,0 +1,8 @@
+# opencv-contrib-python includes the core cv2 package and the extra modules.
+# Do not install opencv-python alongside it.
+opencv-contrib-python
+numpy
+matplotlib
+jupyter
+ipykernel
+Pillow
